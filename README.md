@@ -58,5 +58,4 @@ http://127.0.0.1:5000
 5. Download the sanitized document
 
 ## Author
-
-Lokesh S
+Abishek V
